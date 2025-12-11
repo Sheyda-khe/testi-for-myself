@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CyberWise</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="brand">
+      <img src="assets/images/logo.png" alt="CyberWise Logo" class="brand-icon">
+      <span class="brand-name">CyberWise</span>
+    </div>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="index.html" class="active">Etusivu</a></li>
+        <li><a href="pages/tietoameista.html">Tietoa meistä</a></li>
+        <li><a href="pages/yhteystiedot.html">Yhteystiedot</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-left"></div>
+    <div class="hero-right">
+      <h1>Tervetuloa CyberWiseen</h1>
+      <p>
+        Olipa kyse sitten tietojenkalastelusta, haittaohjelmista tai salasanoihin kohdistuvista hyökkäksistä, yli 60-vuotiaat aikuiset kokevat enemmän kyberrikollisuutta kuin mikään muu ikäryhmä. 
+        Siksi CyberWise on omistautunut vähentämään digitaalisen rikollisuuden, verkkohuijausten ja taloudellisten petosten aiheuttamaa epäsuhtaista haittaa tarjoamalla koulutusta, tukea ja käytännöllisiä työkaluja. 
+        Autamme ikääntyneitä käyttämään internetiä turvallisesti ja itsevarmasti, suojaamaan omia tietojaan sekä tunnistamaan huijaukset ennen kuin vahinkoa ehtii syntyä.
+      </p>
+    </div>
+  </section>
+
+  <!-- CARDS -->
+  <main>
+    <section class="cards">
+      <h2>Opettele suojaamaan itsesi verkossa</h2>
+      <div class="card-container">
+        <article class="card"><h3>Salasanaturvallisuus</h3><p>Opi luomaan vahvoja salasanoja ja suojaamaan tilit.</p></article>
+        <article class="card"><h3>Tietojenkalastelu</h3><p>Kuinka tunnistaa huijaussähköpostit ja viestit.</p></article>
+        <article class="card"><h3>Huijaus nettikaupassa</h3><p>Turvalliset tavat ostaa verkossa.</p></article>
+        <article class="card"><h3>Sijoitushuijaus</h3><p>Vältä sijoituspetoksia ja huijauksia.</p></article>
+        <article class="card"><h3>Viranomaishuijaukset</h3><p>Tunnista viranomaisia jäljittelevät huijaukset.</p></article>
+        <article class="card"><h3>Isovanhempien huijaukset</h3><p>Suojataan ikääntyneet sukulaiset huijauksilta.</p></article>
+        <article class="card"><h3>Romanssihuijaus</h3><p>Tunnista huijaukset deittailussa verkossa.</p></article>
+        <article class="card"><h3>Yksityisyys ja kotiverkon turvallisuus</h3><p>Suojataan henkilökohtaiset tiedot ja kotiverkko.</p></article>
+        <article class="card"><h3>Verkkopankki ja maksuturva</h3><p>Turvalliset tavat käyttää verkkopankkia ja maksaa verkossa.</p></article>
+        <article class="card"><h3>Oma osaaminen / Pelit ja testit</h3><p>Harjoittele taitojasi ja testaa kyberturvallisuusosaamista.</p></article>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2025 CyberWise — Kaikki oikeudet pidätetään</p>
+  </footer>
+
+  <!-- CHATBOT -->
+  <div id="chatbot">
+    <div id="chat-header">
+      ChatBot
+      <span id="chat-close" style="float:right;cursor:pointer;">&times;</span>
+    </div>
+    <div id="chat-messages"></div>
+    <div style="display:flex; padding:5px;">
+      <input id="chat-input" type="text" placeholder="Type your message..." 
+             style="flex:1; padding:6px; border-radius:20px; border:none; outline:none;" />
+      <button id="chat-send" style="margin-left:5px;">➤</button>
+    </div>
+  </div>
+
+  <!-- LINK TO CHATBOT SCRIPT -->
+  <script src="chatbot.js"></script>
+
+</body>
+</html>
